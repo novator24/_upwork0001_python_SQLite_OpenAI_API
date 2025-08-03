@@ -1,0 +1,73 @@
+Symbolic Memory System - Demo Interface
+========================================
+
+┌─────────────────────────────────────────────────────────────────┐
+│                    Symbolic Memory System                      │
+│              GPT Memory Automation & ChatGPT Integration       │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐
+│ Memory Management│  │ Search & Retrieve│  │ Backup & Restore│  │   Statistics    │
+└─────────────────┘  └─────────────────┘  └─────────────────┘  └─────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ Create Memory                                                  │
+├─────────────────────────────────────────────────────────────────┤
+│ Memory Content: Remember to buy groceries: milk, bread, eggs  │
+│ Memory Type: RAM ○  ROM ●                                     │
+│ [Store Memory] [Clear]                                         │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ Natural Language Commands                                      │
+├─────────────────────────────────────────────────────────────────┤
+│ Command: freeze node 2                                         │
+│ Result: Node 2 frozen successfully ✓                           │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ Memory Nodes                                                   │
+├─────────────────────────────────────────────────────────────────┤
+│ ID: 1 - Buy groceries [ACTIVE]                                │
+│ ID: 2 - Meeting tomorrow [FROZEN]                             │
+│ ID: 3 - Python project idea [ACTIVE]                           │
+│ [Freeze Selected] [Unfreeze Selected] [Delete Selected]       │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ Search Results                                                 │
+├─────────────────────────────────────────────────────────────────┤
+│ Query: "meeting"                                               │
+│ Found 1 result: Meeting tomorrow (ROM)                        │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ System Statistics                                              │
+├─────────────────────────────────────────────────────────────────┤
+│ RAM: 5/100 items | ROM: 2 items | Total: 7 nodes             │
+│ Auto-backup: Enabled | Last backup: 2024-01-15 14:30         │
+│ Dormant Memories: 2 items need review                         │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ Action Buttons                                                 │
+├─────────────────────────────────────────────────────────────────┤
+│ [Store Memory] [Freeze Selected] [Search] [Create Backup]     │
+└─────────────────────────────────────────────────────────────────┘
+
+Phase 1: Database Setup ✓    Phase 2: GPT Bridge ✓    Phase 3: Frontend ✓
+
+Features Demonstrated:
+✓ SQLite database with nodes, tags, delta logs
+✓ RAM/ROM memory separation
+✓ Natural language command processing
+✓ Auto-backup and delta logging
+✓ Tag suggestions and dormant memory detection
+✓ GUI and CLI interfaces
+✓ Google Drive integration (optional)
+
+Next Steps:
+1. Run 'python main.py --gui' for full GUI interface
+2. Run 'python main.py --cli --interactive' for CLI
+3. Run 'python main.py --demo' for complete demo
+4. Check README.md for detailed documentation 
